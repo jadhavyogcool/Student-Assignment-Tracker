@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Assignment Tracker</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Assignment Tracker</h1>
+            <button id="logout-btn" class="btn-secondary hidden">Logout</button>
+        </header>
+
+        <main id="app">
+            <section id="login-section">
+                <h2>Welcome Back</h2>
+                <p>Track all your Google Classroom assignments in one place.</p>
+                <button id="login-btn" class="btn-primary">
+                    <span>Connect with Google Classroom</span>
+                </button>
+            </section>
+
+            <section id="dashboard" class="hidden">
+                <div id="courses-container" class="grid">
+                    <!-- Courses will be injected here -->
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>
